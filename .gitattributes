@@ -1,0 +1,15 @@
+* text=auto
+*.py text eol=lf
+*.cs text eol=lf
+*.md text eol=lf
+*.png binary
+*.exr binary
+*.jpg binary
+*.fbx binary
+*.blend binary
+*.ZTL binary
+*.ZPR binary
+*.zip binary
+*.npz binary
+*.pdf binary
+*.dxf -text
