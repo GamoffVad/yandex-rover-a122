@@ -1,0 +1,16 @@
+{
+  "totals": {
+    "points": 1235708,
+    "faces": 1230678,
+    "quads": 1230678,
+    "triangles": 0,
+    "ngons": 0,
+    "non_manifold_edges": 0,
+    "inconsistent_edges": 0,
+    "boundary_edges": 0,
+    "loose_verts": 0,
+    "zero_area_faces": 0,
+    "shells": 2672,
+    "concave_or_distorted": 0
+  }
+}
