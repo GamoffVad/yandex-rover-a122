@@ -1,0 +1,19 @@
+{
+  "models/A122-Geometry.zip": "30e2b5a26233f22d33de36804e83b26a8141b01ce49939f41be0dff895960e66",
+  "textures/detail/metal_surface.png": "9c7f1e9498168eb288927bf38bc66a4b48988f8d33800b6a5419b02f0bb4a8a1",
+  "textures/detail/mold_surface.png": "172dd93bd99e05e5dbc7c72b712a27350489ee935247306987734481758e4d6d",
+  "textures/detail/rubber_surface.png": "3e73b1ad5d87a4dba7ded68fdeb507c4ade4a9a7a0e88cdaac6c285829743a81",
+  "textures/high/A122_BaseColor_8K.png": "d271fddb9e179a69f0a00fe3dec83e2730c82754cab5d588a89dd6756e67063a",
+  "textures/high/A122_Emission_8K.png": "87a9c2b7214adf2e4a7c6e8e5fbd135f37872c6e36ddcfc5e1f9a949733af05a",
+  "textures/high/A122_Height_8K.png": "04f3358938e4feccff295c75f4e659e3c1bcf0a15653f80f5ff7e0b4ab8f6fb2",
+  "textures/high/A122_ORM_8K.png": "1b9807b2f129593820c229e1341aa85b9b97d21dbe95b446b887ac1fe1d3c34b",
+  "textures/lighting/concrete_pavement_diff_2k.jpg": "e5a1cecfe7765cc0b24a6ab0abf492bd21c9e7af64e97fc46ef6021d0645fbd3",
+  "textures/lighting/concrete_pavement_disp_2k.jpg": "ab724fbe03ae03af5565bedf9fc299612e4cd086fffa6a2828488b78f4e0062a",
+  "textures/lighting/concrete_pavement_nor_gl_2k.jpg": "72def937e418ccc9d7736c9b1f51ae22a127fa2a53a54f4d1fe4d3cf828b781c",
+  "textures/lighting/concrete_pavement_rough_2k.jpg": "e97b7d190dcda5a842813502505bf3d1b2348b4cad57b1d51d1bcc694a92d137",
+  "textures/lighting/schadowplatz_4k.exr": "133b500cbe54f59f159dc19e4af674c1a262de8ce093870738caf8aa74c6d7af",
+  "textures/low/A122_Low_BaseColor_4K.png": "c434510c9fcc55827b9d16e0dade70a1dab21ad4c96bca194eb885fe1566afc3",
+  "textures/low/A122_Low_Emission_4K.png": "521cc0f668e40c846d9b75e63b87a9e96bac4a355bb1158bf4aac0f704d087b1",
+  "textures/low/A122_Low_NormalGL_4K.png": "cd7f26bf0d0d7e9d5ec6486a10ba42b217936094037522533c6b76612e2b502a",
+  "textures/low/A122_Low_ORM_4K.png": "664ec6b602296bbd0bce3e1404cbcfa29432b43831fcf9d05b9df2b9c562c338"
+}
