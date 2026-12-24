@@ -12,4 +12,7 @@
 *.zip binary
 *.npz binary
 *.pdf binary
-*.dxf -text
+*.dxf binary
+*.csv -text whitespace=cr-at-eol
+*.txt text eol=lf
+*.json text eol=lf

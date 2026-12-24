@@ -1,0 +1,27 @@
+﻿joint;parent;X_mm;Y_mm;Z_mm;motion_axis;property;unit;min;max;basis
+CTRL_A122;;0,00000;0,00000;0,00000;root;;;;;Расчёт по ригу
+Hull;CTRL_A122;0,00000;0,00000;0,00000;X, Z;Travel_mm, Body_mm;mm;;;Расчёт по ригу
+Lid;Hull;116,66237;0,00000;600,50089;+Y;Lid_deg;deg;0;90;Расчёт по ригу
+Hatch;Hull;-449,36616;0,00000;242,54426;-Y;Hatch_deg;deg;0;90;Расчёт по ригу
+Lidar_Axis_09deg;Hull;265,97100;0,00000;709,34581;+9 deg Y fixed;;;;;Расчёт по ригу
+Scanner;Lidar_Axis_09deg;265,97100;0,00000;709,34581;local Z;Lidar_deg;deg;;;Расчёт по ригу
+Lift.R1;Hull;-276,53302;-238,70177;107,54237;Z;Lift_R1_mm;mm;-16;8;Расчёт по ригу
+Wheel.R1;Lift.R1;-276,53302;-238,70177;107,54237;Y;Travel_mm, Roll_mm, Trim_R1_deg;mm, mm, deg;;;Расчёт по ригу
+Lift.R2;Hull;0,00000;-238,70177;107,54237;Z;Lift_R2_mm;mm;-16;8;Расчёт по ригу
+Wheel.R2;Lift.R2;0,00000;-238,70177;107,54237;Y;Travel_mm, Roll_mm, Trim_R2_deg;mm, mm, deg;;;Расчёт по ригу
+Lift.R3;Hull;276,53302;-238,70177;107,54237;Z;Lift_R3_mm;mm;-16;8;Расчёт по ригу
+Wheel.R3;Lift.R3;276,53302;-238,70177;107,54237;Y;Travel_mm, Roll_mm, Trim_R3_deg;mm, mm, deg;;;Расчёт по ригу
+Arm.R1;Hull;-138,26651;-185,31553;158,04805;Y;Lift_R1_mm;mm;-16;8;Расчёт по ригу
+Arm.R2;Hull;-138,26651;-185,31553;158,04805;Y;Lift_R2_mm;mm;-16;8;Расчёт по ригу
+Arm.R3;Hull;138,26651;-185,31553;158,04805;Y;Lift_R2_mm;mm;-16;8;Расчёт по ригу
+Arm.R4;Hull;138,26651;-185,31553;158,04805;Y;Lift_R3_mm;mm;-16;8;Расчёт по ригу
+Lift.L1;Hull;-276,53302;238,70177;107,54237;Z;Lift_L1_mm;mm;-16;8;Расчёт по ригу
+Wheel.L1;Lift.L1;-276,53302;238,70177;107,54237;Y;Travel_mm, Roll_mm, Trim_L1_deg;mm, mm, deg;;;Расчёт по ригу
+Lift.L2;Hull;0,00000;238,70177;107,54237;Z;Lift_L2_mm;mm;-16;8;Расчёт по ригу
+Wheel.L2;Lift.L2;0,00000;238,70177;107,54237;Y;Travel_mm, Roll_mm, Trim_L2_deg;mm, mm, deg;;;Расчёт по ригу
+Lift.L3;Hull;276,53302;238,70177;107,54237;Z;Lift_L3_mm;mm;-16;8;Расчёт по ригу
+Wheel.L3;Lift.L3;276,53302;238,70177;107,54237;Y;Travel_mm, Roll_mm, Trim_L3_deg;mm, mm, deg;;;Расчёт по ригу
+Arm.L1;Hull;-138,26651;185,31553;158,04805;Y;Lift_L1_mm;mm;-16;8;Расчёт по ригу
+Arm.L2;Hull;-138,26651;185,31553;158,04805;Y;Lift_L2_mm;mm;-16;8;Расчёт по ригу
+Arm.L3;Hull;138,26651;185,31553;158,04805;Y;Lift_L2_mm;mm;-16;8;Расчёт по ригу
+Arm.L4;Hull;138,26651;185,31553;158,04805;Y;Lift_L3_mm;mm;-16;8;Расчёт по ригу
