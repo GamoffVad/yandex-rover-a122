@@ -85,3 +85,26 @@ python motionlow.py
 Для дополнительных проверок `audit.py` и `auditlow.py` используют модуль `zb_audit` из набора [Scenario ZBrush](https://github.com/scenario-labs/skills/tree/208936255772598e9e64f83a5f6873ea882c474f/skills/dcc/zbrush). Для экспорта через GoZ в `transfer.py` и `lodtransfer.py` требуется `zb_goz` оттуда же. Добавьте папки scripts нужных модулей в PYTHONPATH. Эти модули не нужны для готовых файлов, сборки Blender или генерации OBJ.
 
 Файлы ZPR и ZTL сохранены в ZBrush 2026.001. В них есть UV и PolyPaint. Для полной детализации Low Poly подключите внешние карты 4K. В проекте Blender карты уже встроены.
+
+## Проверка движения и сборка демонстрации
+
+В качестве входных данных подойдёт [опубликованная сцена](https://github.com/GamoffVad/yandex-rover-a122/releases/download/v1.0.0/Rover-A122-PBR.blend) или пересобранный файл той же версии. После подготовки проекта из корня репозитория запустите в PowerShell следующие команды. В примере файл сцены находится в build.
+
+```powershell
+Set-Location build/engine
+blender -b --factory-startup --disable-autoexec ../Rover-A122-PBR.blend --python-exit-code 1 --python compare_motion.py -- ../../models/A122-Low-Motion.fbx ../motion-compare.json
+```
+
+Проверка сопоставляет положение и ориентацию 26 физических узлов на всех 240 кадрах. Файл FBX читается после сброса фоновой сцены к пустому состоянию с частотой 24 кадра/с и смещением импорта 0. [Отчёт о проверке](../checks/motion-compare.json).
+
+Для видео дополнительно нужны ReportLab, embreex, OpenCV, NumPy, Poppler с утилитой pdftoppm, FFmpeg с libx264 и ffprobe. Для подписей используются Segoe UI и Consolas либо DejaVu Sans и DejaVu Sans Mono. Рендер EEVEE требует совместимого графического устройства.
+
+```powershell
+python motion_layers.py
+blender -b --factory-startup --disable-autoexec ../Rover-A122-PBR.blend --python-exit-code 1 --python motion_render.py -- preview/frames 1-240 20
+python motion_encode.py
+```
+
+В каталоге preview появятся A122-Motion.mp4 и A122-Motion.csv. Время во втором столбце отсчитывается в секундах от первого кадра. Ролик показывает облегчённую сетку, крупные планы ходовой части и лидара, открывание верхней крышки и задней створки. Положение колёс и шарниров на схеме синхронизировано с параметрами из Blender. Дополнительные камеры и контактное затемнение пола создаются в памяти фонового процесса. В исходный файл сцены они не записываются.
+
+Значения графика основаны на свойствах Lid_deg и Hatch_deg, оба показаны как положительные углы открытия. При пересчёте в мировые координаты учитывайте противоположные направления вращения створок. Roll_mm задаёт вращение колёс на месте. Во время проверки корпус не перемещается по земле.

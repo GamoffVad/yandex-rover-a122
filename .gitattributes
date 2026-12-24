@@ -16,3 +16,4 @@
 *.csv -text whitespace=cr-at-eol
 *.txt text eol=lf
 *.json text eol=lf
+*.mp4 binary
